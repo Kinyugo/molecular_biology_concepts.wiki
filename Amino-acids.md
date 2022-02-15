@@ -1,19 +1,24 @@
 # Amino acids 
 
-These are molecules that combine to form proteins. They consist of an amino group (NH<sub>2</sub>), an acidic carboxyl group (COOH) and an organic group R, which is unique for each amino acid. 
+These are molecules that combine to form proteins. They consist of an amino group (-NH<sup>+</sup><sub>3</sub>), an acidic carboxyl group (-CO<sup>-</sup><sub>2</sub>) and an organic group R, which is unique for each amino acid. 
 
+| ![Generic amino acid](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/L-amino_acid_structure.svg/1024px-L-amino_acid_structure.svg.png) |
+|:--:|
+| <b>_Structure of a generic amino acid_</b>|
+
+## Classification
 They can be classified into three groups: 
   1. Essential amino acids
   2. Non-essential amino acids 
   3. Conditional amino acids 
 
-## Essential amino acids 
+### Essential amino acids 
 Sourced from food as they cannot be synthesized by the body. These are histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, and valine.
 
-## Non-essential amino acids 
+### Non-essential amino acids 
 These are produced by the body. They include alanine, arginine, asparagine, aspartic acid, cysteine, glutamic acid, glutamine, glycine, proline, serine, and tyrosine.
 
-## Conditional amino acids
+### Conditional amino acids
 These are non-essential except in times of illness. They include arginine, cysteine, glutamine, tyrosine, glycine, ornithine, proline, and serine.
 
 ## Amino acids table 
